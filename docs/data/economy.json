@@ -1,6 +1,6 @@
 {
-  "date": "2026-11-29",
-  "generated_at": "2026-11-29T02:30:41.001035+00:00",
+  "date": "2026-11-30",
+  "generated_at": "2026-11-30T02:55:56.442902+00:00",
   "indicators": {
     "policy_rate": {
       "kr": {
@@ -9,10 +9,6 @@
         "avg_6m": 2.792,
         "avg_1y": 2.646,
         "history_5y": [
-          {
-            "date": "2021-11-01",
-            "value": 1.0
-          },
           {
             "date": "2021-12-01",
             "value": 1.0
@@ -256,10 +252,6 @@
         "avg_1m": 4.0,
         "avg_1y": 3.808,
         "history_5y": [
-          {
-            "date": "2021-11-30",
-            "value": 0.25
-          },
           {
             "date": "2021-12-01",
             "value": 0.25
@@ -7555,6 +7547,10 @@
           {
             "date": "2026-11-28",
             "value": 4.0
+          },
+          {
+            "date": "2026-11-29",
+            "value": 4.0
           }
         ]
       }
@@ -7566,10 +7562,6 @@
         "avg_6m": 120.148,
         "avg_1y": 119.188,
         "history_5y": [
-          {
-            "date": "2021-11-01",
-            "value": 103.87
-          },
           {
             "date": "2021-12-01",
             "value": 104.04
@@ -7815,10 +7807,6 @@
         "avg_1y": 331.259,
         "history_5y": [
           {
-            "date": "2021-11-01",
-            "value": 278.919
-          },
-          {
             "date": "2021-12-01",
             "value": 280.845
           },
@@ -8054,14 +8042,10 @@
       }
     },
     "fx_usd_krw": {
-      "latest": 1342.7,
-      "avg_1m": 1336.9,
-      "avg_1y": 1428.972,
+      "latest": 1341.1,
+      "avg_1m": 1336.857,
+      "avg_1y": 1428.874,
       "history_5y": [
-        {
-          "date": "2021-11-30",
-          "value": 1193.4
-        },
         {
           "date": "2021-12-01",
           "value": 1187.7
@@ -12965,6 +12949,10 @@
         {
           "date": "2026-11-27",
           "value": 1342.7
+        },
+        {
+          "date": "2026-11-30",
+          "value": 1341.1
         }
       ]
     }
@@ -12975,11 +12963,6 @@
       "headlines": []
     },
     "keyword_groups": {
-      "무역 & 정책": {
-        "sub_summary_bullets": [],
-        "articles": [],
-        "extra_topics": []
-      },
       "물가 & 환율": {
         "sub_summary_bullets": [],
         "articles": [],
@@ -12990,17 +12973,22 @@
         "articles": [],
         "extra_topics": []
       },
-      "주식 & 투자": {
-        "sub_summary_bullets": [],
-        "articles": [],
-        "extra_topics": []
-      },
       "성장 & 경기": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
       },
+      "주식 & 투자": {
+        "sub_summary_bullets": [],
+        "articles": [],
+        "extra_topics": []
+      },
       "통화 & 금리": {
+        "sub_summary_bullets": [],
+        "articles": [],
+        "extra_topics": []
+      },
+      "무역 & 정책": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
