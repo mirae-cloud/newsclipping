@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-02T17:00:53.853929+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-03T21:10:03.609976+00:00",
   "indicators": {
     "policy_rate": {
       "kr": {
@@ -256,10 +256,6 @@
         "avg_1m": 4.0,
         "avg_1y": 3.808,
         "history_5y": [
-          {
-            "date": "2021-12-03",
-            "value": 0.25
-          },
           {
             "date": "2021-12-04",
             "value": 0.25
@@ -7559,16 +7555,20 @@
           {
             "date": "2026-12-02",
             "value": 4.0
+          },
+          {
+            "date": "2026-12-03",
+            "value": 4.0
           }
         ]
       }
     },
     "cpi": {
       "kr": {
-        "latest": 120.73,
-        "avg_1m": 120.73,
-        "avg_6m": 120.148,
-        "avg_1y": 119.188,
+        "latest": 120.4,
+        "avg_1m": 120.4,
+        "avg_6m": 120.228,
+        "avg_1y": 119.455,
         "history_5y": [
           {
             "date": "2021-12-01",
@@ -7805,6 +7805,10 @@
           {
             "date": "2026-10-01",
             "value": 120.73
+          },
+          {
+            "date": "2026-11-01",
+            "value": 120.4
           }
         ]
       },
@@ -8050,14 +8054,10 @@
       }
     },
     "fx_usd_krw": {
-      "latest": 1324.7,
-      "avg_1m": 1336.8,
-      "avg_1y": 1428.67,
+      "latest": 1326.1,
+      "avg_1m": 1336.82,
+      "avg_1y": 1428.581,
       "history_5y": [
-        {
-          "date": "2021-12-03",
-          "value": 1177.3
-        },
         {
           "date": "2021-12-06",
           "value": 1178.6
@@ -12961,6 +12961,10 @@
         {
           "date": "2026-12-02",
           "value": 1324.7
+        },
+        {
+          "date": "2026-12-03",
+          "value": 1326.1
         }
       ]
     }
@@ -12971,6 +12975,11 @@
       "headlines": []
     },
     "keyword_groups": {
+      "무역 & 정책": {
+        "sub_summary_bullets": [],
+        "articles": [],
+        "extra_topics": []
+      },
       "주식 & 투자": {
         "sub_summary_bullets": [],
         "articles": [],
@@ -12987,11 +12996,6 @@
         "extra_topics": []
       },
       "금융 & 가계": {
-        "sub_summary_bullets": [],
-        "articles": [],
-        "extra_topics": []
-      },
-      "무역 & 정책": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
