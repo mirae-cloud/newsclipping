@@ -1,6 +1,6 @@
 {
   "date": "2026-12-04",
-  "generated_at": "2026-12-03T21:10:03.609976+00:00",
+  "generated_at": "2026-12-04T10:49:28.175505+00:00",
   "indicators": {
     "policy_rate": {
       "kr": {
@@ -256,10 +256,6 @@
         "avg_1m": 4.0,
         "avg_1y": 3.808,
         "history_5y": [
-          {
-            "date": "2021-12-04",
-            "value": 0.25
-          },
           {
             "date": "2021-12-05",
             "value": 0.25
@@ -8054,9 +8050,9 @@
       }
     },
     "fx_usd_krw": {
-      "latest": 1326.1,
-      "avg_1m": 1336.82,
-      "avg_1y": 1428.581,
+      "latest": 1321.0,
+      "avg_1m": 1336.7,
+      "avg_1y": 1428.474,
       "history_5y": [
         {
           "date": "2021-12-06",
@@ -12965,6 +12961,10 @@
         {
           "date": "2026-12-03",
           "value": 1326.1
+        },
+        {
+          "date": "2026-12-04",
+          "value": 1321.0
         }
       ]
     }
@@ -12975,17 +12975,12 @@
       "headlines": []
     },
     "keyword_groups": {
-      "무역 & 정책": {
+      "통화 & 금리": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
       },
       "주식 & 투자": {
-        "sub_summary_bullets": [],
-        "articles": [],
-        "extra_topics": []
-      },
-      "통화 & 금리": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
@@ -13001,6 +12996,11 @@
         "extra_topics": []
       },
       "물가 & 환율": {
+        "sub_summary_bullets": [],
+        "articles": [],
+        "extra_topics": []
+      },
+      "무역 & 정책": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
