@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-06",
-  "generated_at": "2026-12-06T02:37:43.947755+00:00",
+  "date": "2026-12-07",
+  "generated_at": "2026-12-07T02:50:29.232595+00:00",
   "indicators": {
     "policy_rate": {
       "kr": {
@@ -256,10 +256,6 @@
         "avg_1m": 4.0,
         "avg_1y": 3.808,
         "history_5y": [
-          {
-            "date": "2021-12-07",
-            "value": 0.25
-          },
           {
             "date": "2021-12-08",
             "value": 0.25
@@ -7555,6 +7551,10 @@
           {
             "date": "2026-12-05",
             "value": 4.0
+          },
+          {
+            "date": "2026-12-06",
+            "value": 4.0
           }
         ]
       }
@@ -8050,14 +8050,10 @@
       }
     },
     "fx_usd_krw": {
-      "latest": 1321.0,
-      "avg_1m": 1336.7,
-      "avg_1y": 1428.474,
+      "latest": 1317.3,
+      "avg_1m": 1336.467,
+      "avg_1y": 1428.333,
       "history_5y": [
-        {
-          "date": "2021-12-07",
-          "value": 1183.7
-        },
         {
           "date": "2021-12-08",
           "value": 1181.2
@@ -12961,6 +12957,10 @@
         {
           "date": "2026-12-04",
           "value": 1321.0
+        },
+        {
+          "date": "2026-12-07",
+          "value": 1317.3
         }
       ]
     }
@@ -12971,12 +12971,7 @@
       "headlines": []
     },
     "keyword_groups": {
-      "무역 & 정책": {
-        "sub_summary_bullets": [],
-        "articles": [],
-        "extra_topics": []
-      },
-      "주식 & 투자": {
+      "금융 & 가계": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
@@ -12991,12 +12986,17 @@
         "articles": [],
         "extra_topics": []
       },
-      "금융 & 가계": {
+      "물가 & 환율": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
       },
-      "물가 & 환율": {
+      "무역 & 정책": {
+        "sub_summary_bullets": [],
+        "articles": [],
+        "extra_topics": []
+      },
+      "주식 & 투자": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
