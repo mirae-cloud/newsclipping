@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-10",
-  "generated_at": "2026-12-10T09:56:58.923537+00:00",
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T11:05:43.662345+00:00",
   "indicators": {
     "policy_rate": {
       "kr": {
@@ -256,10 +256,6 @@
         "avg_1m": 4.0,
         "avg_1y": 3.808,
         "history_5y": [
-          {
-            "date": "2021-12-11",
-            "value": 0.25
-          },
           {
             "date": "2021-12-12",
             "value": 0.25
@@ -7809,10 +7805,10 @@
         ]
       },
       "us": {
-        "latest": 337.476,
-        "avg_1m": 337.476,
-        "avg_6m": 334.544,
-        "avg_1y": 331.259,
+        "latest": 337.196,
+        "avg_1m": 337.196,
+        "avg_6m": 335.08,
+        "avg_1y": 332.27,
         "history_5y": [
           {
             "date": "2021-12-01",
@@ -8045,14 +8041,18 @@
           {
             "date": "2026-10-01",
             "value": 337.476
+          },
+          {
+            "date": "2026-11-01",
+            "value": 337.196
           }
         ]
       }
     },
     "fx_usd_krw": {
-      "latest": 1320.0,
-      "avg_1m": 1335.427,
-      "avg_1y": 1427.946,
+      "latest": 1319.6,
+      "avg_1m": 1334.903,
+      "avg_1y": 1427.83,
       "history_5y": [
         {
           "date": "2021-12-13",
@@ -12961,6 +12961,10 @@
         {
           "date": "2026-12-10",
           "value": 1320.0
+        },
+        {
+          "date": "2026-12-11",
+          "value": 1319.6
         }
       ]
     }
@@ -12971,6 +12975,11 @@
       "headlines": []
     },
     "keyword_groups": {
+      "성장 & 경기": {
+        "sub_summary_bullets": [],
+        "articles": [],
+        "extra_topics": []
+      },
       "물가 & 환율": {
         "sub_summary_bullets": [],
         "articles": [],
@@ -12986,17 +12995,12 @@
         "articles": [],
         "extra_topics": []
       },
-      "성장 & 경기": {
+      "금융 & 가계": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
       },
       "통화 & 금리": {
-        "sub_summary_bullets": [],
-        "articles": [],
-        "extra_topics": []
-      },
-      "금융 & 가계": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
