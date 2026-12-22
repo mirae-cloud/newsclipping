@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-21",
-  "generated_at": "2026-12-21T00:40:03.272189+00:00",
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T02:52:58.120662+00:00",
   "indicators": {
     "policy_rate": {
       "kr": {
@@ -253,13 +253,9 @@
       },
       "us": {
         "latest": 4.25,
-        "avg_1m": 4.092,
-        "avg_1y": 3.823,
+        "avg_1m": 4.1,
+        "avg_1y": 3.824,
         "history_5y": [
-          {
-            "date": "2021-12-22",
-            "value": 0.25
-          },
           {
             "date": "2021-12-23",
             "value": 0.25
@@ -7555,6 +7551,10 @@
           {
             "date": "2026-12-20",
             "value": 4.25
+          },
+          {
+            "date": "2026-12-21",
+            "value": 4.25
           }
         ]
       }
@@ -8054,14 +8054,10 @@
       }
     },
     "fx_usd_krw": {
-      "latest": 1349.9,
-      "avg_1m": 1334.48,
-      "avg_1y": 1427.338,
+      "latest": 1337.2,
+      "avg_1m": 1333.297,
+      "avg_1y": 1427.227,
       "history_5y": [
-        {
-          "date": "2021-12-22",
-          "value": 1191.5
-        },
         {
           "date": "2021-12-23",
           "value": 1191.2
@@ -12961,6 +12957,14 @@
         {
           "date": "2026-12-18",
           "value": 1349.9
+        },
+        {
+          "date": "2026-12-21",
+          "value": 1340.9
+        },
+        {
+          "date": "2026-12-22",
+          "value": 1337.2
         }
       ]
     }
@@ -12971,17 +12975,7 @@
       "headlines": []
     },
     "keyword_groups": {
-      "성장 & 경기": {
-        "sub_summary_bullets": [],
-        "articles": [],
-        "extra_topics": []
-      },
-      "금융 & 가계": {
-        "sub_summary_bullets": [],
-        "articles": [],
-        "extra_topics": []
-      },
-      "주식 & 투자": {
+      "무역 & 정책": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
@@ -12996,7 +12990,17 @@
         "articles": [],
         "extra_topics": []
       },
-      "무역 & 정책": {
+      "금융 & 가계": {
+        "sub_summary_bullets": [],
+        "articles": [],
+        "extra_topics": []
+      },
+      "성장 & 경기": {
+        "sub_summary_bullets": [],
+        "articles": [],
+        "extra_topics": []
+      },
+      "주식 & 투자": {
         "sub_summary_bullets": [],
         "articles": [],
         "extra_topics": []
